@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio | Nova Hidayatun</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+.hero{
+
+background:white;
+border-radius:25px;
+padding:40px;
+display:flex;
+align-items:center;
+gap:40px;
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+.hero img{
+
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #2563eb;
+
+}
+
+.hero h1{
+
+font-size:45px;
+color:#1e3a8a;
+
+}
+
+.hero h3{
+
+margin:8px 0 20px;
+font-weight:400;
+color:#666;
+
+}
+
+.btn{
+
+display:inline-block;
+padding:12px 28px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#1d4ed8;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+margin-top:35px;
+
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.card h2{
+
+margin-bottom:20px;
+color:#1e3a8a;
+
+}
+
+table{
+
+width:100%;
+
+}
+
+td{
+
+padding:8px 0;
+
+}
+
+.skill{
+
+margin:15px 0;
+
+}
+
+.skill span{
+
+display:flex;
+justify-content:space-between;
+margin-bottom:6px;
+
+}
+
+.bar{
+
+height:8px;
+background:#e5e7eb;
+border-radius:50px;
+
+}
+
+.fill{
+
+height:100%;
+border-radius:50px;
+background:#2563eb;
+
+}
+
+footer{
+
+text-align:center;
+padding:30px;
+color:#777;
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+flex-direction:column;
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<img src="https://cdn.phototourl.com/free/2026-07-28-d0e477e1-291c-43d1-85d3-8b6054cb5491.jpg">
+
+<div>
+
+<h1>Nova Hidayatun</h1>
+
+<h3>Pelajar SMK • Teknik Komputer dan Jaringan</h3>
+
+<p>
+Saya merupakan siswi SMK Panca Bhakti Rakit jurusan Teknik Komputer dan Jaringan yang memiliki minat di bidang teknologi, jaringan komputer, dan pengembangan website.
+</p>
+
+<br>
+
+<a href="#" class="btn">Hubungi Saya</a>
+
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>👤 Data Diri</h2>
+
+<table>
+
+<tr><td>Nama</td><td>: Nova Hidayatun</td></tr>
+
+<tr><td>Sekolah</td><td>: SMK Panca Bhakti Rakit</td></tr>
+
+<tr><td>Jurusan</td><td>: Teknik Komputer dan Jaringan</td></tr>
+
+<tr><td>Alamat</td><td>: Banjarnegara</td></tr>
+
+<tr><td>Email</td><td>: email@gmail.com</td></tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>💻 Keahlian</h2>
+
+<div class="skill">
+
+<span>HTML <b>90%</b></span>
+
+<div class="bar">
+<div class="fill" style="width:90%"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<span>CSS <b>85%</b></span>
+
+<div class="bar">
+<div class="fill" style="width:85%"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<span>JavaScript <b>70%</b></span>
+
+<div class="bar">
+<div class="fill" style="width:70%"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<span>Jaringan Komputer <b>90%</b></span>
+
+<div class="bar">
+<div class="fill" style="width:90%"></div>
+</div>
+
+</div>
+
+  
+<div> 
+  
+</div> 
+
+<h2>📖 Tentang Saya</h2>
+
+<p>
+Saya memiliki kemampuan bekerja dalam tim, bertanggung jawab, cepat belajar, serta mampu membuat website sederhana menggunakan HTML dan CSS. Saya juga memiliki dasar konfigurasi jaringan komputer dan Microsoft Office.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>📞 Kontak</h2>
+
+<p>📱 08xxxxxxxxxx</p>
+
+<p>📧 email@gmail.com</p>
+
+<p>📍 Banjarnegara, Jawa Tengah</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 • Nova Hidayatun
+
+</footer>
+
+</div>
+
+</body>
+</html>
